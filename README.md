@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Fish-Ring
 
-<!--
-**Fish-Ring/Fish-Ring** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student and Java backend developer. I build practical tools with Java, Python and AI-assisted development, and I am available for remote freelance projects.
 
-Here are some ideas to get you started:
+## What I can help with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Spring Boot REST APIs, bug fixes, tests and CI setup
+- Adding AI features (LLM APIs) to existing Java services
+- Small automation tools and data-processing scripts
+- Dependency upgrades and maintenance for Java projects
+
+## Featured projects
+
+- **StudentTools** — A student toolkit for dealing with online assignments and tasks. ⭐ 37
+- **RainClassroomAssistantAiVersion** — An AI assistant for Rain Classroom, built with Python. ⭐ 6
+- **ink-tools** — A minimalist e-ink toolbox built with Java and native Canvas. Zero dependencies, zero permissions, zero network.
+- **GitFace** — Git multi-identity and SSH route manager with TUI and CLI, built with Go.
+
+## Tech stack
+
+Java · Spring Boot · Python · Go · Git · GitHub Actions · REST APIs · LLM API integration
+
+## Contact
+
+- Email: uberiol@126.com
+- Available for remote freelance work — feel free to open an issue or send an email.
